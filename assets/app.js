@@ -12,6 +12,7 @@
     return null;
   }
   if (/[?&]dl=1/.test(location.search) && link()) { location.href = link(); }
+  document.querySelectorAll('[data-store]').forEach(function(a){ a.addEventListener('click', function(){ if (window.ym) try{ ym(window.YM_ID,'reachGoal','download_click'); }catch(_){} if (TRACK) a.href = TRACK; }); });
   document.querySelectorAll('[data-dl]').forEach(function(a){
     a.addEventListener('click', function(e){
       var u = link();
