@@ -41,3 +41,5 @@
 var set=function(on){v.classList.toggle('on',!!on)};
 v.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.v==='1');v.dataset.manual=1})});
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();setTimeout(function(){if(!v.dataset.manual)set(1)},1300)}},{threshold:.45});io.observe(v)}else set(1);})();
+
+(function(){document.querySelectorAll('.pipe').forEach(function(p){if(!('IntersectionObserver' in window))return;p.classList.add('anim');var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){p.classList.add('go');io.disconnect()}},{threshold:.25});io.observe(p)})})();

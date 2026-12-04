@@ -341,18 +341,23 @@ nav{display:none!important}
 .ib .ql{font-weight:900;font-size:13px;color:var(--b);letter-spacing:.02em}
 /* pipeline вместо развилки со стрелками */
 .pipe{display:flex;flex-direction:column;align-items:center;max-width:620px;margin:0 auto}
-.pn{display:flex;align-items:center;gap:14px;width:100%;max-width:420px;background:#fff;border:1px solid var(--l);border-radius:20px;padding:14px 18px;text-align:left;box-shadow:0 10px 26px rgba(8,9,28,.06)}
-.pn .ib{margin:0;width:52px;height:52px;border-radius:15px}
+.pn{display:flex;flex-direction:column;align-items:center;gap:10px;width:100%;max-width:400px;background:#fff;border:1px solid var(--l);border-radius:22px;padding:18px 18px 16px;text-align:center;box-shadow:0 10px 26px rgba(8,9,28,.06)}
+.pn .ib{margin:0 auto;width:52px;height:52px;border-radius:15px}
 .pn b{display:block;font-size:16px;line-height:1.25}
 .pn span.s{display:block;font-size:13.5px;color:var(--g);line-height:1.35;margin-top:2px}
 .pn.main{background:linear-gradient(135deg,#0C75F7,#3b9bff);border:0;color:#fff;box-shadow:0 16px 36px rgba(12,117,247,.35)}
 .pn.main .ib{background:rgba(255,255,255,.18)}
 .pn.main .ib img{width:52px;height:52px;border-radius:15px}
 .pn.main span.s{color:#dce9ff}
-.pc{position:relative;display:block;width:2px;height:40px;margin:0 auto;background:linear-gradient(#cfe1fb,#0C75F7);border-radius:2px}
-.pc:after{content:"";position:absolute;left:50%;bottom:-2px;width:9px;height:9px;border-right:2px solid var(--b);border-bottom:2px solid var(--b);transform:translateX(-50%) rotate(45deg)}
-.pc:before{content:"";position:absolute;left:50%;top:0;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--b);box-shadow:0 0 0 4px rgba(12,117,247,.15);animation:pdot 2.4s cubic-bezier(.5,0,.5,1) infinite}
-@keyframes pdot{0%{transform:translateY(0);opacity:0}15%{opacity:1}80%{opacity:1}100%{transform:translateY(30px);opacity:0}}
+.pc{position:relative;display:block;width:16px;height:46px;margin:0 auto}
+.pc svg{display:block;width:16px;height:46px}
+.pc i{position:absolute;left:50%;top:2px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--b);box-shadow:0 0 0 4px rgba(12,117,247,.15);animation:pdot 2.4s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes pdot{0%{transform:translateY(0);opacity:0}15%{opacity:1}75%{opacity:1}100%{transform:translateY(32px);opacity:0}}
+.pipe.anim>*{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:calc(var(--d)*.16s)}
+.pipe.anim.go>*{opacity:1;transform:none}
+.pipe.anim .pout .o{opacity:0;transform:scale(.9);transition:opacity .45s ease,transform .5s cubic-bezier(.3,1.4,.5,1);transition-delay:calc(.75s + var(--k)*.12s)}
+.pipe.anim.go .pout .o{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.pipe.anim>*,.pipe.anim .pout .o{opacity:1;transform:none;transition:none}.pc i{display:none}}
 .pout{width:100%;background:#fff;border:1px solid var(--l);border-radius:24px;padding:16px 12px 14px;box-shadow:0 10px 26px rgba(8,9,28,.06)}
 .pout .lbl{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--b);margin-bottom:12px;text-align:center}
 .pout .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
@@ -381,6 +386,9 @@ nav{display:none!important}
 .trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-top:16px;font-size:13px;color:var(--g)}
 .trust span:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--b);margin:0 7px 2px 0}
 .frow .vis img.flat{width:230px;transform:none;filter:drop-shadow(0 16px 24px rgba(8,9,28,.22));border-radius:12px}
+.ptag{width:220px;aspect-ratio:1.586;border-radius:18px;background:linear-gradient(135deg,#4aa3ff 0%,#0C75F7 50%,#0a3f99 100%);color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;box-shadow:0 18px 34px rgba(12,117,247,.35);position:relative;overflow:hidden}
+.ptag:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.28) 45%,transparent 60%);background-size:250% 100%;animation:tshine 4.5s ease-in-out infinite}
+.ptag span{font-size:13px;opacity:.85;font-weight:600}.ptag b{font-size:40px;line-height:1.1;font-weight:900;letter-spacing:-.01em}.ptag em{font-style:normal;font-size:13px;opacity:.85}
 /* хаб */
 .hub{display:grid;gap:14px;max-width:760px;margin:0 auto}
 .hub a{display:block;background:#fff;border:1px solid var(--l);border-radius:24px;padding:22px;color:var(--d);text-decoration:none;box-shadow:0 10px 26px rgba(8,9,28,.06)}
