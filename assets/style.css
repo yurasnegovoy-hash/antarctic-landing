@@ -192,7 +192,7 @@ section:has(.cmpg) .sub,section:has(.cmpg) .note{color:#aeb4cc}
 .thaw .tcard{position:absolute;left:50%;top:50%;width:226px;transform:translate(-50%,-52%);animation:tfloat 6s ease-in-out infinite;perspective:800px}
 .thaw .tilt{position:relative;animation:ttilt 6s ease-in-out infinite;transform-style:preserve-3d}
 .thaw .tilt img{width:100%;display:block;filter:drop-shadow(0 22px 26px rgba(8,9,28,.32))}
-.thaw .shine{position:absolute;inset:0;-webkit-mask:url(assets/card-rub.webp) center/100% 100% no-repeat;mask:url(assets/card-rub.webp) center/100% 100% no-repeat;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.75) 48%,transparent 60%) no-repeat;background-size:250% 100%;animation:tshine 4s ease-in-out infinite}
+.thaw .shine{position:absolute;inset:0;-webkit-mask:url(card-rub.webp) center/100% 100% no-repeat;mask:url(card-rub.webp) center/100% 100% no-repeat;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.75) 48%,transparent 60%) no-repeat;background-size:250% 100%;animation:tshine 4s ease-in-out infinite}
 .thaw .toast{position:absolute;display:flex;align-items:center;gap:8px;background:#fff;border-radius:14px;padding:7px 10px 7px 7px;box-shadow:0 10px 26px rgba(8,9,28,.16);font-size:11px;color:var(--g);text-align:left;white-space:nowrap;opacity:0}
 .thaw .toast img,.thaw .toast .tc{width:28px;height:28px;border-radius:8px;object-fit:contain;flex:0 0 28px}
 .thaw .toast .tc{background:linear-gradient(145deg,#3fd69a,#17a063);color:#fff;font-weight:800;font-size:9px;display:flex;align-items:center;justify-content:center}
