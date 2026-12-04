@@ -230,7 +230,9 @@ nav{display:none!important}
 .vs.on .vrow{background:#fff;box-shadow:0 6px 18px rgba(12,117,247,.12)}
 .vl2{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:#6f7f99}
 .vs.on .vl2{color:var(--b)}
-.vv{display:grid}
+.vv{display:grid;position:relative}
+.vs.on .vo{position:absolute;left:0;right:0;top:0}
+.vs:not(.on) .vn{position:absolute;left:0;right:0;top:0}
 .vo,.vn{grid-area:1/1;font-size:16px;line-height:1.35;transition:opacity .4s calc(var(--i)*.12s),transform .4s calc(var(--i)*.12s),filter .4s calc(var(--i)*.12s)}
 .vo{color:#5d6b82;text-decoration:line-through;text-decoration-color:rgba(93,107,130,.45)}
 .vn{color:var(--d);font-weight:800;font-size:17px;opacity:0;transform:translateY(8px);filter:blur(3px)}
