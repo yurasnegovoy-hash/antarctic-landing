@@ -36,3 +36,8 @@
     });
   }
 })();
+
+(function(){var v=document.getElementById('vs');if(!v)return;
+var set=function(on){v.classList.toggle('on',!!on)};
+v.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){set(b.dataset.v==='1');v.dataset.manual=1})});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();setTimeout(function(){if(!v.dataset.manual)set(1)},1300)}},{threshold:.45});io.observe(v)}else set(1);})();
