@@ -185,6 +185,11 @@ section:has(.cmpg) .sub,section:has(.cmpg) .note{color:#aeb4cc}
 }
 
 nav{display:none!important}
+.h1l span,.h1l em,.leadl span{display:block;white-space:nowrap}
+.h1l{font-size:34px;line-height:1.1}
+.leadl{font-size:17px;line-height:1.5}
+@media(max-width:380px){.h1l{font-size:29px}.leadl{font-size:15.5px}}
+@media(min-width:860px){.h1l{font-size:58px}.leadl{font-size:20px}}
 .mcard{position:relative;display:block;width:66px;height:42px;border-radius:8px;background:linear-gradient(135deg,#3b9bff 0%,#0C75F7 45%,#08091C 100%);transform:rotate(-8deg);box-shadow:0 8px 16px rgba(12,117,247,.35);color:#fff;font-size:10px;font-weight:800;text-align:right;padding:24px 7px 0 0;letter-spacing:.05em}
 .mcard i{position:absolute;left:8px;top:9px;width:13px;height:10px;border-radius:2px;background:linear-gradient(135deg,#ffe08a,#d4a73a)}
 .mcard.sm{width:56px;height:36px;padding-top:19px;font-size:9px}
