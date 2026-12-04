@@ -446,6 +446,7 @@ nav{display:none!important}
 .vsec .bl{display:block}
 @media(max-width:420px){.vsec .sub{font-size:14.5px}}
 h2,h3,.sub,.step p,.step h3,.pout .o span,.al li,.cc .for,.frow li{text-wrap:balance}
+.vn{font-weight:500!important;font-size:16px!important}.vo,.vn{text-wrap:balance}
 /* хаб */
 .hub{display:grid;gap:14px;max-width:760px;margin:0 auto}
 .hub a{display:block;background:#fff;border:1px solid var(--l);border-radius:24px;padding:22px;color:var(--d);text-decoration:none;box-shadow:0 10px 26px rgba(8,9,28,.06)}
