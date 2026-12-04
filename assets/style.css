@@ -185,6 +185,16 @@ section:has(.cmpg) .sub,section:has(.cmpg) .note{color:#aeb4cc}
 }
 
 nav{display:none!important}
+.ib{width:60px;height:60px;border-radius:18px;background:linear-gradient(160deg,#eaf3ff,#dbeaff);display:flex;align-items:center;justify-content:center;gap:2px;margin:0 auto 10px;flex:0 0 auto}
+.ib .coin{box-shadow:0 3px 6px rgba(8,9,28,.18)}
+.ib .arr{color:var(--b);font-weight:800;font-size:12px!important}
+.mcard.xs{width:40px;height:26px;border-radius:5px;padding:13px 4px 0 0;font-size:7px;box-shadow:0 4px 8px rgba(12,117,247,.35)}
+.mcard.xs i{left:5px;top:5px;width:8px;height:6px}
+.f b,.fork>.node b{display:block;font-size:15px;line-height:1.2;margin-bottom:4px;white-space:nowrap}
+.f span.t,.fork>.node span.t{display:block;font-size:12.5px;line-height:1.35;color:var(--g)}
+.f span.t span,.fork>.node span.t span{display:block;white-space:nowrap}
+.f{justify-content:flex-start}
+@media(min-width:860px){.f b,.fork>.node b{font-size:17px}.f span.t,.fork>.node span.t{font-size:14px}.ib{width:68px;height:68px}}
 .h1l span,.h1l em,.leadl span{display:block;white-space:nowrap}
 .h1l{font-size:34px;line-height:1.1}
 .leadl{font-size:17px;line-height:1.5}
