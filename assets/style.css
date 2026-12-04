@@ -435,6 +435,10 @@ nav{display:none!important}
 .frow li:before{content:"✓";flex:0 0 22px;height:22px;margin:0;border-radius:50%;background:#eef5ff;color:var(--b);font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;margin-top:0}
 .frow li b{color:var(--d);font-weight:700}
 .final h2{margin-bottom:12px}.final p{margin-bottom:28px}.final .cta{margin-bottom:22px}.final .stores{gap:24px;margin-bottom:0}.final .qrbox{margin-top:28px!important}
+.h1w{font-size:29px;line-height:1.12;text-wrap:balance;letter-spacing:-.01em}
+.h1w em{font-style:normal;color:var(--b)}
+@media(min-width:381px){.h1w{font-size:31px}}
+@media(min-width:860px){.h1w{font-size:48px;line-height:1.08}}
 /* хаб */
 .hub{display:grid;gap:14px;max-width:760px;margin:0 auto}
 .hub a{display:block;background:#fff;border:1px solid var(--l);border-radius:24px;padding:22px;color:var(--d);text-decoration:none;box-shadow:0 10px 26px rgba(8,9,28,.06)}
