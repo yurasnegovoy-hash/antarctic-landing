@@ -1,3 +1,17 @@
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=115014392', 'ym');
+
+    ym(115014392, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    window.YM_115014392 = 115014392;
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/115014392" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
 <link rel="preconnect" href="https://yurasnegovoy-hash.github.io">
 <style>
 
@@ -549,4 +563,18 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e)
 
 (function(){document.querySelectorAll('.pipe').forEach(function(p){if(!('IntersectionObserver' in window))return;p.classList.add('anim');var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){p.classList.add('go');io.disconnect()}},{threshold:.25});io.observe(p)})})();
 
+</script>
+<script>
+(function(){
+  var sent={};
+  function g(n,once){ if(once&&sent[n])return; sent[n]=1; try{ if(window.ym) ym(window.YM_ID,'reachGoal',n); }catch(_){} }
+  function store(h){ return /apps\.apple\.com/.test(h)?'click_ios':/play\.google\.com/.test(h)?'click_android':''; }
+  document.querySelectorAll('[data-store]').forEach(function(a){ a.addEventListener('click',function(){ var s=store(a.href); if(s) g(s); }); });
+  document.querySelectorAll('[data-dl]').forEach(function(a){ a.addEventListener('click',function(){ var s=store(a.getAttribute('href')||''); g(s||'dl_desktop'); }); });
+  document.querySelectorAll('details').forEach(function(d){ d.addEventListener('toggle',function(){ if(d.open) g('faq_open',1); }); });
+  var svc=document.getElementById('svc'); if(svc) svc.addEventListener('change',function(){ if(svc.value.trim().length>1) g('svc_check',1); });
+  function seen(sel,n){ var el=document.querySelector(sel); if(!el||!('IntersectionObserver' in window))return; var io=new IntersectionObserver(function(e){ if(e[0].isIntersecting){ g(n,1); io.disconnect(); } },{threshold:.4}); io.observe(el); }
+  seen('.cards2','view_cards'); seen('.qrbox','view_qr');
+  setTimeout(function(){ g('time_30s',1); },30000);
+})();
 </script>
