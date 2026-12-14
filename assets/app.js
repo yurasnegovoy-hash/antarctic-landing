@@ -2,7 +2,7 @@
 (function(){
   // Сюда вставить трекинговую ссылку AppMetrica, когда её создадим
   var TRACK = '';
-  var IOS = 'https://apps.apple.com/app/id6755539152', AND = 'https://play.google.com/store/apps/details?id=com.antarcticwallet.wallet';
+  var IOS = 'https://apps.apple.com/app/id6755539152', AND = /\/rf/.test(location.pathname) ? 'https://redirect.appmetrica.yandex.com/serve/318383459250811136' : 'https://redirect.appmetrica.yandex.com/serve/390441052953131211';
   var ua = navigator.userAgent || '';
   function link(){
     if (TRACK) return TRACK;
