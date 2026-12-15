@@ -520,6 +520,9 @@ h2,h3,.sub,.step p,.step h3,.pout .o span,.al li,.cc .for{text-wrap:balance}
   // Сюда вставить трекинговую ссылку AppMetrica, когда её создадим
   var TRACK = '';
   var IOS = 'https://apps.apple.com/app/id6755539152', AND = 'https://redirect.appmetrica.yandex.com/serve/318383459250811136';
+  (function(){ try{ var p = new URLSearchParams(location.search), m = {campaign_id:'utm_campaign', ad_id:'utm_content', search_term:'utm_term', yclid:'yclid'}, q = [];
+    for (var k in m){ var v = p.get(m[k]); if (v) q.push(k + '=' + encodeURIComponent(v)); }
+    if (q.length){ AND += '?' + q.join('&'); document.querySelectorAll('a[href*="redirect.appmetrica"]').forEach(function(a){ a.href = AND; }); } }catch(_){} })();
   var ua = navigator.userAgent || '';
   function link(){
     if (TRACK) return TRACK;
