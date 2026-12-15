@@ -523,6 +523,8 @@ h2,h3,.sub,.step p,.step h3,.pout .o span,.al li,.cc .for{text-wrap:balance}
   (function(){ try{ var p = new URLSearchParams(location.search), m = {campaign_id:'utm_campaign', ad_id:'utm_content', search_term:'utm_term', yclid:'yclid'}, q = [];
     for (var k in m){ var v = p.get(m[k]); if (v) q.push(k + '=' + encodeURIComponent(v)); }
     if (q.length){ AND += '?' + q.join('&'); document.querySelectorAll('a[href*="redirect.appmetrica"]').forEach(function(a){ a.href = AND; }); } }catch(_){} })();
+  (function(){ function set(id){ if (!id) return; AND += (AND.indexOf('?') < 0 ? '?' : '&') + 'click_id=' + encodeURIComponent(id); document.querySelectorAll('a[href*="redirect.appmetrica"]').forEach(function(a){ a.href = AND; }); }
+    var n = 0, t = setInterval(function(){ n++; if (window.ym && window.YM_ID){ clearInterval(t); try{ ym(window.YM_ID, 'getClientID', set); }catch(_){} } else if (n > 40) clearInterval(t); }, 250); })();
   var ua = navigator.userAgent || '';
   function link(){
     if (TRACK) return TRACK;
